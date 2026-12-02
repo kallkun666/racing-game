@@ -1,8 +1,20 @@
-# Ember Ridge GP
+# racing-game
 
-A top-down 2D circuit racer for make.fun's best racing game bounty. Three laps
-around the Ember Ridge circuit — climbing S-bends, a hairpin, a long back straight
-and a fast downhill kink — against three AI rivals (Mira Vale, Juno Park, Theo Ash).
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/kallkun666/racing-game/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/kallkun666/racing-game/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+Ember Ridge GP — a top-down 2D circuit racer for make.fun's best racing game bounty. Three laps around the Ember Ridge circuit — climbing S-bends, a hairpin, a long back straight and a fast downhill kink — against three AI rivals (Mira Vale, Juno Park, Theo Ash).
+
+## Run it
+
+```sh
+node serve.ts        # then open http://localhost:8080
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
 
 ## How to play
 
@@ -26,10 +38,6 @@ line after 3 laps wins.
   drift, countdown beeps and a finish fanfare — no audio files
 
 ## Running it
-
-```sh
-node serve.ts        # then open http://localhost:8080
-```
 
 No build step, no network requests: `game/` is plain static files. Screenshots are
 taken from the game's own code with `?shot=start|play|end&seed=1`.
